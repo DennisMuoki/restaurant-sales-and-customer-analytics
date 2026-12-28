@@ -8,24 +8,6 @@
 
 An end-to-end restaurant tipping analysis using Python, Pandas, Matplotlib, and Seaborn. The project moves from raw transaction records to data-quality checks, calculated metrics, exploratory analysis, and visual communication.
 
-> **Scope:** This repository is based only on the published source article. The article documents a Python/Jupyter Notebook workflow with five visualizations. It does not publish an Excel PivotTable workbook or a Power BI dashboard. The included Excel file is a documentation companion, not the original notebook or source dataset.
-
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## Project overview
 
 The project analyzes a restaurant tipping dataset as part of Dennis Muoki’s Datafrik data analytics learning journey. It uses Python in a Jupyter Notebook to examine restaurant transactions, customer spending, tipping behavior, dining patterns, and relationships among customer characteristics.
@@ -76,26 +58,6 @@ The published Python workflow used Pandas to inspect, validate, and prepare the 
 12. Export the prepared dataset to CSV with `to_csv()`.
 
 The quality checks found zero missing values across the seven columns. One duplicate record was identified and removed. The final dataset contained 243 records.
-
-### Preparation screenshots
-
-![Restaurant analytics project overview](Images/01-project-overview.png)
-
-![Python library setup](Images/02-library-setup.png)
-
-![Dataset preview](Images/03-dataset-preview.png)
-
-![Column renaming](Images/04-column-renaming.png)
-
-![Data types](Images/05-data-types.png)
-
-![Dataset information](Images/06-dataset-info.png)
-
-![Descriptive statistics](Images/07-descriptive-statistics.png)
-
-![Missing-value check](Images/08-missing-values.png)
-
-![Duplicate-record check](Images/09-duplicate-record.png)
 
 ## Analysis
 
@@ -153,39 +115,9 @@ The source reports that smokers had a slightly higher average tip amount and per
 
 The scatterplot showed a positive relationship between total bill and tip amount. Higher restaurant bills generally tended to be associated with higher tip amounts. The article also states that this relationship does not mean every higher bill produces a proportionally higher tip.
 
-### Visualization screenshots
-
-![Tip percentage calculation](Images/10-tip-percentage.png)
-
-![Average tip by day](Images/11-average-tip-by-day.png)
-
-![Average tip percentage by day](Images/12-average-tip-percentage-by-day.png)
-
-![Average tip percentage by party size](Images/13-tip-percentage-by-party-size.png)
-
-![Transaction frequency by day and time](Images/14-transaction-frequency.png)
-
-![Tip percentage distribution](Images/15-tip-distribution.png)
-
-![Bill and tip relationship](Images/16-bill-tip-relationship.png)
-
-![Correlation heatmap](Images/17-correlation-heatmap.png)
-
-## Pivot Tables
-
-The source article documents Pandas `groupby()` and aggregation operations rather than Excel PivotTables. The main grouped analyses were:
-
-- Average tip by day.
-- Average tip percentage by day.
-- Average tip by dining period.
-- Average tip percentage by party size.
-- Comparisons across smoker and gender categories.
-
-This repository does not label those Pandas groupings as Excel PivotTables. The Excel companion records the documented grouped analyses and results for portfolio reference.
-
 ## Dashboard
 
-The source project does not publish an Excel or Power BI dashboard. It uses five Python visualizations created with Seaborn and Matplotlib:
+The source projec uses five Python visualizations created with Seaborn and Matplotlib:
 
 1. Average tip percentage by day — barplot.
 2. Restaurant transaction frequency by day and time — countplot.
@@ -229,33 +161,6 @@ The article’s analysis supports these portfolio-level business considerations:
 | Matplotlib | Plot foundation, labels, titles, and formatting |
 | Seaborn | Statistical visualizations |
 | Jupyter Notebook | Documented project workflow |
-
-## Repository contents
-
-```text
-.
-├── ATTRIBUTION.md
-├── Images/
-│   ├── 01-project-overview.png
-│   ├── 02-library-setup.png
-│   ├── 03-dataset-preview.png
-│   ├── 04-column-renaming.png
-│   ├── 05-data-types.png
-│   ├── 06-dataset-info.png
-│   ├── 07-descriptive-statistics.png
-│   ├── 08-missing-values.png
-│   ├── 09-duplicate-record.png
-│   ├── 10-tip-percentage.png
-│   ├── 11-average-tip-by-day.png
-│   ├── 12-average-tip-percentage-by-day.png
-│   ├── 13-tip-percentage-by-party-size.png
-│   ├── 14-transaction-frequency.png
-│   ├── 15-tip-distribution.png
-│   ├── 16-bill-tip-relationship.png
-│   └── 17-correlation-heatmap.png
-├── Restaurant_Sales_and_Customer_Analytics.xlsx
-└── README.md
-```
 
 ## Conclusion
 
